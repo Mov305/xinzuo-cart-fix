@@ -4,7 +4,7 @@ Fix for the cart delivery charges display: boundary condition bug, customer-faci
 
 ## Loom
 
-
+[Video Intro](https://www.loom.com/share/01b6480c031441bc8b3820d14da4d31b)
 
 
 
